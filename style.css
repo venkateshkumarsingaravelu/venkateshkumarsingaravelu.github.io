@@ -183,6 +183,14 @@ a:hover { color: var(--primary-hover); }
 .domain-card:hover { transform: translateY(-4px); }
 .domain-icon { font-size: 2rem; line-height: 1; }
 .domain-card p { color: var(--muted); flex: 1; }
+.sub-title { font-size: 1.35rem; font-weight: 700; margin: 3rem 0 1.25rem; }
+.practice-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.practice {
+  display: flex; gap: 0.85rem; align-items: flex-start; padding: 1.1rem 1.2rem;
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+}
+.practice > span { font-size: 1.5rem; line-height: 1.2; }
+.practice p { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
 
 /* CREDENTIALS */
 .cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
