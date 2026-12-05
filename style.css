@@ -133,7 +133,7 @@ a:hover { color: var(--primary-hover); }
 .timeline li::before {
   content: ""; position: absolute; left: calc(-2rem - 7px); top: 6px;
   width: 12px; height: 12px; border-radius: 50%; background: var(--primary);
-  box-shadow: 0 0 0 4px var(--bg-alt);
+  box-shadow: 0 0 0 4px var(--bg);
 }
 .when { font-size: 0.85rem; color: var(--primary); font-weight: 600; }
 .timeline p { color: var(--muted); }
@@ -172,6 +172,17 @@ a:hover { color: var(--primary-hover); }
 .timeline ul { padding-left: 1.1rem; color: var(--muted); }
 .timeline ul li { padding-bottom: 0.3rem; }
 .timeline ul li::before { display: none; }
+
+/* DOMAINS */
+.domain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+.domain-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.6rem; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 0.75rem;
+  border-top: 4px solid var(--primary); transition: transform 0.2s;
+}
+.domain-card:hover { transform: translateY(-4px); }
+.domain-icon { font-size: 2rem; line-height: 1; }
+.domain-card p { color: var(--muted); flex: 1; }
 
 /* CREDENTIALS */
 .cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
